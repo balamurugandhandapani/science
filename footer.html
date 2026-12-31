@@ -1,4 +1,20 @@
 <footer>
-    &copy; 2026 Balamurugan Dhandapani &ndash; All rights reserved.<br>
-    Developed, Designed &amp; Maintained by BALAMURUGAN D.
+  &copy; <span id="year">2026</span> Balamurugan Dhandapani All rights reserved.<br>
+  Developed, Designed &amp; Maintained by BALAMURUGAN D.
 </footer>
+
+<script>
+  function updateYear() {
+    const start = 2026;
+    const now = Number(new Intl.DateTimeFormat("en-US", {
+      timeZone: "Asia/Kolkata",
+      year: "numeric"
+    }).format(new Date()));
+
+    document.getElementById("year").textContent =
+      now > start ? `${start} - ${now}` : `${start}`;
+  }
+
+  updateYear();
+  setInterval(updateYear, 60000); // updates pages left open over midnight
+</script>
