@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Physics Tools | Balamurugan Dhandapani</title>
-<meta name="description" content="Free physics tools: photon energy and wavelength converter, Bragg's law, Scherrer crystallite size, projectile motion, Ohm's law, unit converter and physical constants.">
-<link rel="canonical" href="https://www.balamurugandhandapani.in/Physics.html">
+<title>Portfolio | Balamurugan Dhandapani</title>
+<meta name="description" content="Academic portfolio of Balamurugan Dhandapani — Physics graduate, research in material science and Terahertz (THz), education, skills, work experience, certifications, and awards.">
+<link rel="canonical" href="https://www.balamurugandhandapani.in/portfolio.html">
 <link rel="icon" type="image/png" sizes="16x16" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="katex/katex.min.css">
+<link rel="stylesheet" href="portfolio.css">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self';">
 </head>
 <body>
@@ -24,7 +24,7 @@
 <!-- Nav (loaded live from nav.html) -->
 <div id="include-nav"></div>
 
-<!-- Physics Tools (loaded live from physics-body.html) -->
+<!-- Portfolio content (loaded live from portfolio-body.html) -->
 <div id="include-body"></div>
 
 <!-- Footer (loaded live from footer.html) -->
@@ -53,9 +53,6 @@
       loadInclude('include-footer', 'footer.html'),
     ]);
     await loadScript('common.js');
-    await loadScript('katex/katex.min.js');
-    await loadScript('tex.js');
-    await loadScript('physics.js');
   })().catch(err => {
     console.error(err);
     document.body.insertAdjacentHTML('afterbegin',
