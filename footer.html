@@ -1,20 +1,36 @@
-<script>
-  function updateYear() {
-    const start = 2026;
-    const now = Number(new Intl.DateTimeFormat("en-US", {
-      timeZone: "Asia/Kolkata",
-      year: "numeric"
-    }).format(new Date()));
 
-    document.getElementById("year").textContent =
-      now > start ? `${start} - ${now}` : `${start}`;
+<footer>
+  &copy; <span id="year">2026</span>
+  Balamurugan Dhandapani. All rights reserved.<br>
+
+  Developed, Designed &amp; Maintained by BALAMURUGAN D.
+</footer>
+
+<script>
+(function () {
+  function updateYear() {
+    const startYear = 2026;
+
+    const currentYear = parseInt(
+      new Intl.DateTimeFormat("en-US", {
+        timeZone: "Asia/Kolkata",
+        year: "numeric"
+      }).format(new Date()),
+      10
+    );
+
+    const yearElement = document.getElementById("year");
+
+    if (yearElement) {
+      yearElement.textContent =
+        currentYear > startYear
+          ? `${startYear} - ${currentYear}`
+          : `${startYear}`;
+    }
   }
 
   updateYear();
-  setInterval(updateYear, 60000); // updates pages left open over midnight
-</script>
 
-<footer>
-  &copy; <span id="year">2026</span> Balamurugan Dhandapani All rights reserved.<br>
-  Developed, Designed &amp; Maintained by BALAMURUGAN D.
-</footer>
+  setInterval(updateYear, 60000);
+})();
+</script>
